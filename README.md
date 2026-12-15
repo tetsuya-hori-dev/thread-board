@@ -4,6 +4,11 @@
 スレッドの作成・一覧表示と、各スレッドへのレス投稿・表示機能を備えています。
 
  画面イメージ
+<img width="1120" height="509" alt="画像7" src="https://github.com/user-attachments/assets/3d371171-ce6e-47bb-b792-8e4a81e14b6e" />
+<img width="1130" height="534" alt="画像6" src="https://github.com/user-attachments/assets/4ceeb0c8-600b-4f05-ab14-0e56f09cc057" />
+<img width="1139" height="515" alt="画像5" src="https://github.com/user-attachments/assets/9a7be6e7-8f3e-44ad-9628-67ddb2f76a7f" />
+<img width="1130" height="506" alt="画像4" src="https://github.com/user-attachments/assets/6fccc746-9f7c-40c0-bcd5-b921bf2e0109" />
+<img width="1192" height="566" alt="画像1" src="https://github.com/user-attachments/assets/466c7b9f-4904-4f26-b432-9b8f1f737abc" />
 
 
  開発体制・担当範囲
