@@ -34,7 +34,7 @@
   - `title`：スレッドタイトル
 - `res` テーブル
   - `id`：レスID(主キー・自動採番)
-  - `threadid`：`thread` テーブルと紐づくスレッドID
+  - `threadid`：`thread` テーブルと紐づくスレッドID(thread・threadidを参照する外部キー)
   - `username`：投稿者名
   - `text`：レス本文
 
