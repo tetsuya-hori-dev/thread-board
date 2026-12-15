@@ -30,10 +30,10 @@
 
  データベース構成（テーブル設計）
 - `thread` テーブル
-  - `threadid`：スレッドID
+  - `threadid`：スレッドID(主キー・自動採番)
   - `title`：スレッドタイトル
 - `res` テーブル
-  - `id`：レスID
+  - `id`：レスID(主キー・自動採番)
   - `threadid`：`thread` テーブルと紐づくスレッドID
   - `username`：投稿者名
   - `text`：レス本文
