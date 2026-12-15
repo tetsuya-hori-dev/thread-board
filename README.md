@@ -13,13 +13,13 @@
  開発体制・担当範囲
 - 開発体制：チーム開発（3名 / 制作期間：約3日）
 - 私の担当範囲：
-  - モデルクラスの作成
+  - modelクラスの作成
   - DAOクラスの作成（MySQLとのデータベース連携処理）
   - 発表用パワーポイント資料の作成
   - 全体のコード・記述ミスの確認（全体チェック）
 
  使用技術
-- バックエンド：Java（Servlet / JSP）
+- バックエンド：Java（Servlet / JSP/model/DAO）
 - データベース：MySQL
 - フロントエンド：HTML / CSS / JavaScript
 - 開発環境：Eclipse / Tomcat
